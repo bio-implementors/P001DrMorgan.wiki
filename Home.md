@@ -1,0 +1,3 @@
+Welcome to the P001DrMorgan wiki!
+
+ML 03/04/16: I have been stumbling a little with the project, first, because of the data structures for the RNA-seq data, which I am not very familiar with yet, and second, the actual R code. (I had been using R more for distinct statistical problems.) However, I am learning, and starting to see what we are trying to see. I think once that I feel it better, then I can extrapolate towards the PathPrinting idea. Let me spend today, while I'm visiting Oberlin with Julien (I'll stay in the library), Friday, 3/4, adding more comments in the R script. Then, Bill, you can retake a copy from GitHub, and add your code change to fix the bug at line 105.
